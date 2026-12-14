@@ -1,0 +1,14 @@
+Ref,Qty,Value,Maker,Candidate MPN,Footprint,Mount
+SW1,1,PREV,Panasonic,EVQ-PE105K,Button_Switch_SMD:SW_SPST_EVQPE1,Front
+SW2,1,PLAY,Panasonic,EVQ-PE105K,Button_Switch_SMD:SW_SPST_EVQPE1,Front
+SW3,1,NEXT,Panasonic,EVQ-PE105K,Button_Switch_SMD:SW_SPST_EVQPE1,Front
+SW4,1,HOME,Panasonic,EVQ-PE105K,Button_Switch_SMD:SW_SPST_EVQPE1,Front
+H1,1,M2,,PCB,MountingHole:MountingHole_2.2mm_M2,PCB
+H2,1,M2,,PCB,MountingHole:MountingHole_2.2mm_M2,PCB
+H3,1,M2,,PCB,MountingHole:MountingHole_2.2mm_M2,PCB
+H4,1,M2,,PCB,MountingHole:MountingHole_2.2mm_M2,PCB
+J4,1,OLED LINK,Samtec,ESQ-104-12-G-S,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,Rear
+J8,1,OLED,Samtec,TSW-104-07-G-S,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Front
+C1,1,100n,Murata,GRM188R71C104KA01D,Capacitor_SMD:C_0603_1608Metric,Front
+J6,1,KEYS,Samtec,ESQ-104-12-G-S,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,Rear
+J7,1,BACK,Samtec,ESQ-102-12-G-S,Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical,Rear

@@ -1,0 +1,15 @@
+Pad,X mm,Y mm,Net,Main side,Panel side
+H1:,3.5,4.0,,F.Cu,F.Cu
+H2:,56.5,4.0,,F.Cu,F.Cu
+H3:,3.5,92.0,,F.Cu,F.Cu
+H4:,56.5,92.0,,F.Cu,F.Cu
+J4:1,17.0,23.0,/GND,F.Cu,B.Cu
+J4:2,19.54,23.0,/3V3,F.Cu,B.Cu
+J4:3,22.08,23.0,/SCL,F.Cu,B.Cu
+J4:4,24.62,23.0,/SDA,F.Cu,B.Cu
+J6:1,8.7,25.0,/PREV,F.Cu,B.Cu
+J6:2,8.7,27.54,/PLAY,F.Cu,B.Cu
+J6:3,8.7,30.08,/NEXT,F.Cu,B.Cu
+J6:4,8.7,32.62,/GND,F.Cu,B.Cu
+J7:1,49.3,43.0,/HOME,F.Cu,B.Cu
+J7:2,51.84,43.0,/GND,F.Cu,B.Cu

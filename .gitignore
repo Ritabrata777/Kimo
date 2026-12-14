@@ -1,0 +1,15 @@
+*.kicad_prl
+*.lck
+~*
+*-backups/
+*.bak
+*.rpt
+*.d356
+CAM/
+Stencil/
+Positions.csv
+SMD.csv
+*.zip
+__pycache__/
+.DS_Store
+Thumbs.db
