@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0b0c;
+  --surface: #131315;
+  --surface-2: #18181b;
+  --line: rgba(236, 235, 230, 0.11);
+  --line-strong: rgba(236, 235, 230, 0.22);
+  --ink: #ecebe6;
+  --dim: #b4b2aa;
+  --mute: #8d8b84;
+  --gold: #d4ab5c;
+  --gold-soft: rgba(212, 171, 92, 0.16);
+  --emerald: #1b6b5c;
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--ink);
+    color-scheme: dark;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    overflow-x: clip;
+    font-feature-settings: "ss01" on, "cv02" on;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, kbd, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .kimo-cursor {
+    display: none !important;
+  }
+}
+
+.kimo-scroll::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+
+.kimo-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.kimo-scroll::-webkit-scrollbar-thumb {
+  background: rgba(236, 235, 230, 0.2);
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
